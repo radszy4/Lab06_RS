@@ -23,7 +23,7 @@ int main()
 	// Zad7();
 	// Zad8();
 	// Zad9();
-	Zad10();
+	// Zad10();
 } // koniec main
 
 void Zad1() {
@@ -137,5 +137,10 @@ void Zad10() {
 		exit(1);
 	}
 // rozbicie maila na nazwê i domenê:
-	cout << mail;
+	string nazwa, domena;
+	int malpa = mail.find('@', 0);
+	nazwa = mail.substr(0, malpa);
+	domena = mail.substr(malpa+1);
+	cout << "Nazwa: " << nazwa << endl;
+	cout << "Domena: " << domena << endl;
 }
