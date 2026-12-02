@@ -9,6 +9,7 @@ void Zad5();
 void Zad6();
 void Zad7();
 void Zad8();
+void Zad9();
 
 int main()
 {
@@ -19,7 +20,8 @@ int main()
 	// Zad5();
 	// Zad6();
 	// Zad7();
-	Zad8();
+	// Zad8();
+	Zad9();
 } // koniec main
 
 void Zad1() {
@@ -108,4 +110,19 @@ void Zad8() {
 	cout << "Rok: " << data.substr(0, 4) << endl;
 	cout << "Miesiac: " << data.substr(5, 2) << endl;
 	cout << "Dzien: " << data.substr(8, 2) << endl;
+}
+void Zad9() {
+	string text;
+// tekst od uzytkownika:
+	cout << "Wprowadx tekst: " << endl;
+	getline(cin, text);
+// szukane s³owo:
+	string word;
+	cout << "Podaj slowo, ktore chcialbys znalezc w tekscie powyzej: " << endl;
+	cin >> word;
+// czy podane slowo wystepuje?
+	cout << "Jesli podane slowo wystepuje w tekscie, ponizej widac wartosc liczbowa jego poczatku." << endl;
+	cout << "Jesli podane slowo nie wystepuje to wartosc wynosi -1." << endl;
+	cout << "Wartosc: " << text.find(word, 0) << endl;
+	cout << "Wypisane slowo: " << text.substr((text.find(word, 0)), word.length()) << endl;
 }
