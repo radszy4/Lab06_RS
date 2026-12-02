@@ -8,6 +8,7 @@ void Zad4();
 void Zad5();
 void Zad6();
 void Zad7();
+void Zad8();
 
 int main()
 {
@@ -18,6 +19,7 @@ int main()
 	// Zad5();
 	// Zad6();
 	// Zad7();
+	Zad8();
 } // koniec main
 
 void Zad1() {
@@ -84,4 +86,26 @@ void Zad7() {
 	cin >> b;
 // wyœwietlanie wyciêtego fragmentu wg. podanych parametrów:
 	cout << text.substr(a, b) << endl;
+}
+void Zad8() {
+	string data;
+	string rr, mm, dd;
+// u¿ytkownik wprowadza date:
+	cout << "Podaj rok: ";
+	cin >> rr;
+	cout << "Podaj miesiac: ";
+	cin >> mm;
+	cout << "Podaj dzien: ";
+	cin >> dd;
+	data = rr + '-' + mm + '-' + dd;
+// wyœwietlanie daty:
+	cout << data << endl;
+// zastosowanie .find()
+	cout << "Wartosc liczbowa pierwszej cyfry dla roku wynosi: " << data.find(rr, 0) << endl;
+	cout << "Wartosc liczbowa pierwszej cyfry dla roku wynosi: " << data.find(mm, 0) << endl;
+	cout << "Wartosc liczbowa pierwszej cyfry dla roku wynosi: " << data.find(dd, 0) << endl;
+// wyodrêbnianie roku, miesi¹ca i dnia:
+	cout << "Rok: " << data.substr(0, 4) << endl;
+	cout << "Miesiac: " << data.substr(5, 2) << endl;
+	cout << "Dzien: " << data.substr(8, 2) << endl;
 }
