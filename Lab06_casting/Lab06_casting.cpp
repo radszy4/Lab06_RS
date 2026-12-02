@@ -10,6 +10,7 @@ void Zad6();
 void Zad7();
 void Zad8();
 void Zad9();
+void Zad10();
 
 int main()
 {
@@ -21,7 +22,8 @@ int main()
 	// Zad6();
 	// Zad7();
 	// Zad8();
-	Zad9();
+	// Zad9();
+	Zad10();
 } // koniec main
 
 void Zad1() {
@@ -125,4 +127,15 @@ void Zad9() {
 	cout << "Jesli podane slowo nie wystepuje to wartosc wynosi -1." << endl;
 	cout << "Wartosc: " << text.find(word, 0) << endl;
 	cout << "Wypisane slowo: " << text.substr((text.find(word, 0)), word.length()) << endl;
+}
+void Zad10() {
+// wprowadzanie maila:
+	string mail;
+	cout << "Podaj adres email: ";
+	if(!(cin >> mail)) {
+		cout << "Invalid input!" << endl;
+		exit(1);
+	}
+// rozbicie maila na nazwê i domenê:
+	cout << mail;
 }
