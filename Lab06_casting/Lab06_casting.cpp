@@ -12,6 +12,7 @@ void Zad8();
 void Zad9();
 void Zad10();
 void Zad11();
+void Zad12();
 
 int main()
 {
@@ -26,6 +27,7 @@ int main()
 	// Zad9();
 	// Zad10();
 	// Zad11();
+	// Zad12();
 } // koniec main
 
 void Zad1() {
@@ -164,4 +166,18 @@ void Zad11() {
 // wyœwietlanie danych i ich wielkoœci:
 	cout << "Imie i nazwisko: " << id << endl;
 	cout << "Dlugosc powyzszego tekstu wynosi: " << id.length() << endl;
+}
+void Zad12() {
+	string numeral;
+// wprowadzanie liczby jako dane tekstowe:
+	cout << "Enter numeral(s): ";
+	if(!(cin >> numeral)) {
+		cout << "Invalid input!" << endl;
+		exit(1);
+	}
+// wyœwietlanie liczby jako wartoœæ liczbowa:
+	int number = stoi(numeral);
+	cout << "Your number: " << number << endl;
+	cout << "Doubbled: " << number*2 << endl;
+	cout << "Number + 10 equals to: " << number+10 << endl;
 }
