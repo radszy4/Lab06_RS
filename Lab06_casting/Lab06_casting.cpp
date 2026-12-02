@@ -11,6 +11,7 @@ void Zad7();
 void Zad8();
 void Zad9();
 void Zad10();
+void Zad11();
 
 int main()
 {
@@ -24,6 +25,7 @@ int main()
 	// Zad8();
 	// Zad9();
 	// Zad10();
+	// Zad11();
 } // koniec main
 
 void Zad1() {
@@ -143,4 +145,23 @@ void Zad10() {
 	domena = mail.substr(malpa+1);
 	cout << "Nazwa: " << nazwa << endl;
 	cout << "Domena: " << domena << endl;
+}
+void Zad11() {
+// wprowadzanie imienia i nazwiska:
+	string name, surname;
+	cout << "Podaj imie i nazwisko." << endl;
+	cout << "imie: ";
+	if(!(cin >> name)) {
+		cout << "Invalid input!" << endl;
+		exit(1);
+	}
+	cout << "nazwisko: ";
+	if(!(cin >> surname)) {
+		cout << "Invalid input!" << endl;
+		exit(1);
+	}
+	string id = name + ' ' + surname;
+// wyœwietlanie danych i ich wielkoœci:
+	cout << "Imie i nazwisko: " << id << endl;
+	cout << "Dlugosc powyzszego tekstu wynosi: " << id.length() << endl;
 }
