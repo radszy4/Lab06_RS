@@ -17,7 +17,7 @@ int main()
 	// Zad4();
 	// Zad5();
 	// Zad6();
-	Zad7();
+	// Zad7();
 } // koniec main
 
 void Zad1() {
@@ -71,5 +71,17 @@ void Zad6() {
 	cout << text.length() << endl;
 }
 void Zad7() {
-
+	string text;
+// wprowadzanie tekstu:
+	cout << "Wprowadz tekst: " << endl;
+	getline(cin, text);
+// wyznaczanie d³ugoœci fragmentu, jaki u¿ytkowik chce wyci¹æ z wprowadzonego tekstu:
+	int a, b;
+	cout << "Podaj liczbowa wartosc poczatku i dlugosci fragmentu tekstu do wyciecia:" << endl;
+	cout << "Poczatek: ";
+	cin >> a;
+	cout << "Dlugosc: ";
+	cin >> b;
+// wyœwietlanie wyciêtego fragmentu wg. podanych parametrów:
+	cout << text.substr(a, b) << endl;
 }
